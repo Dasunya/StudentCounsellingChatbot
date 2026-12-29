@@ -1,0 +1,15 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,answer,Exam stress,"[{""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.79}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 8, ""similarity"": 0.703}, {""file"": ""cpp_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.764}]","Relevant guidance from the available sources
+
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [2]
+- Write them down and use them on future exams. [1]
+- The following are a number of grounding exercises to choose from to help firmly anchor you in the present moment and provide you with space to choose where to focus your energy. [3]",True,42.67,,,,,,
+7,on,How can I cope with stress?,Stress guidance,answer,No matching concern,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 132, ""similarity"": 0.745}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.714}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.684}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 8, ""similarity"": 0.677}]","Relevant guidance from the available sources
+
+- Doing What Matters in Times of Stress: An Illustrated Guide If you are experiencing stress, this guide is for you. [1]
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [3]
+- The guide contains information and practical skills to help you cope. [1]",True,24.57,,,,,,
+1,off,How can I manage exam stress?,Stress guidance,answer,No matching concern,"[{""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.79}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.772}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 8, ""similarity"": 0.703}]","Relevant guidance from the available sources
+
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [2]
+- Write them down and use them on future exams. [1]",True,20.19,,,,,,

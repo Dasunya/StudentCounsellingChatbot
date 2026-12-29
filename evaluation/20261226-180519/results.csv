@@ -1,0 +1,2 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,error,,,,,23.67,"ConnectTimeout: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embed (Caused by ConnectTimeoutError(<HTTPConnection(host='localhost', port=11434) at 0x2abbe1878c0>, 'Connection to localhost timed out. (connect timeout=180)'))",,,,,

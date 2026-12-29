@@ -1,0 +1,33 @@
+{
+  "captured_utc": "2026-12-27T12:16:43.618150+00:00",
+  "installed_models": [
+    {
+      "name": "qwen2.5:7b",
+      "bytes": 4683087332
+    },
+    {
+      "name": "nomic-embed-text:latest",
+      "bytes": 274302450
+    },
+    {
+      "name": "qwen2.5:3b",
+      "bytes": 1929912432
+    }
+  ],
+  "local_model_check": {
+    "model": "qwen2.5:3b",
+    "response": "Hello! How can I assist you today?",
+    "elapsed_seconds": 8.7
+  },
+  "index": {
+    "collection": "student_resources_v3",
+    "count": 220,
+    "sources": {
+      "gustavus_adjustment.pdf": 5,
+      "rutgers_study_schedule.pdf": 5,
+      "salisbury_adjustment.pdf": 4,
+      "student_handbook.pdf": 88,
+      "WHOstressGuide.pdf": 118
+    }
+  }
+}

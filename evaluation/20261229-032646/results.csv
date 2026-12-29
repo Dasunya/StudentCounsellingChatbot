@@ -1,0 +1,2 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,error,,,,,45.56,"ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",,,,,

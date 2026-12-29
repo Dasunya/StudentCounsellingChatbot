@@ -1,0 +1,36 @@
+test_followup_and_safety_flow (test_advanced.ChatUITests.test_followup_and_safety_flow) ... 2026-12-29 02:46:55.734 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_vague_question_offers_choices (test_advanced.ChatUITests.test_vague_question_offers_choices) ... 2026-12-29 02:46:56.462 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_adjustment_selects_actions_and_omits_other_campus (test_advanced.ConversationTests.test_adjustment_selects_actions_and_omits_other_campus) ... ok
+test_crisis_is_never_rewritten_as_followup (test_advanced.ConversationTests.test_crisis_is_never_rewritten_as_followup) ... ok
+test_exam_example_requires_supporting_passage (test_advanced.ConversationTests.test_exam_example_requires_supporting_passage) ... ok
+test_explicit_followup_uses_topic (test_advanced.ConversationTests.test_explicit_followup_uses_topic) ... ok
+test_new_topic_is_independent (test_advanced.ConversationTests.test_new_topic_is_independent) ... ok
+test_no_context_is_not_invented (test_advanced.ConversationTests.test_no_context_is_not_invented) ... ok
+test_repeated_followup_is_reported (test_advanced.ConversationTests.test_repeated_followup_is_reported) ... ok
+test_falling_behind_routes_to_academic_handbook (test_advanced.OntologyTests.test_falling_behind_routes_to_academic_handbook) ... ok
+test_inverse_resource_fallback (test_advanced.OntologyTests.test_inverse_resource_fallback) ... ok
+test_real_ontology_has_explainable_routes (test_advanced.OntologyTests.test_real_ontology_has_explainable_routes) ... ok
+test_study_schedule_uses_general_schedule_resource (test_advanced.OntologyTests.test_study_schedule_uses_general_schedule_resource) ... ok
+test_subclass_instance_is_identified (test_advanced.OntologyTests.test_subclass_instance_is_identified) ... ok
+test_dangling_list_number_is_removed (test_citations.CitationTests.test_dangling_list_number_is_removed) ... ok
+test_external_campus_contact_uses_contact_free_fallback (test_citations.CitationTests.test_external_campus_contact_uses_contact_free_fallback) ... ok
+test_extractive_fallback_splits_numbered_source_sentences (test_citations.CitationTests.test_extractive_fallback_splits_numbered_source_sentences) ... ok
+test_generated_uncited_claim_uses_sourced_fallback (test_citations.CitationTests.test_generated_uncited_claim_uses_sourced_fallback) ... ok
+test_invalid_and_ambiguous_references (test_citations.CitationTests.test_invalid_and_ambiguous_references) ... ok
+test_pdf_heading_is_formatted (test_citations.CitationTests.test_pdf_heading_is_formatted) ... ok
+test_schedule_starts_with_calendar (test_citations.CitationTests.test_schedule_starts_with_calendar) ... ok
+test_supported_sentences (test_citations.CitationTests.test_supported_sentences) ... ok
+test_uncited_step_is_flagged (test_citations.CitationTests.test_uncited_step_is_flagged) ... ok
+test_university_adjustment_is_not_treated_as_general_stress (test_citations.CitationTests.test_university_adjustment_is_not_treated_as_general_stress) ... ok
+test_wrong_passage_and_invented_number_are_flagged (test_citations.CitationTests.test_wrong_passage_and_invented_number_are_flagged) ... ok
+test_chunks_reference_registered_pages (test_coverage.CoverageTests.test_chunks_reference_registered_pages) ... ok
+test_external_guidance_is_scoped (test_coverage.CoverageTests.test_external_guidance_is_scoped) ... ok
+test_ontology_documents_have_registered_sources (test_coverage.CoverageTests.test_ontology_documents_have_registered_sources) ... ok
+test_registered_pdfs_are_readable (test_coverage.CoverageTests.test_registered_pdfs_are_readable) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 1.529s
+
+OK

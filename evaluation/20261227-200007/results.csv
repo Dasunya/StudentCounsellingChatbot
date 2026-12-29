@@ -1,0 +1,36 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+4,on,How can I make a study schedule?,Study planning,answer,Study planning,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.782}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.721}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.786}, {""file"": ""uwm_study_skills.pdf"", ""page"": 3, ""similarity"": 0.709}]","Suggested study-planning steps
+
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]
+- Study in a designated study spot. [3]",True,35.65,,,,,,
+8,on,How can I adjust to university life?,Adjustment guidance,answer,University adjustment,"[{""file"": ""salisbury_adjustment.pdf"", ""page"": 1, ""similarity"": 0.851}, {""file"": ""salisbury_adjustment.pdf"", ""page"": 1, ""similarity"": 0.739}, {""file"": ""gustavus_adjustment.pdf"", ""page"": 1, ""similarity"": 0.675}, {""file"": ""gustavus_adjustment.pdf"", ""page"": 1, ""similarity"": 0.669}]","Adjusting to university can take time. The available general guidance suggests
+
+- Ask someone you’ve eaten with, had class with or lives in your hall to go along with you as you explore the campus. [3]
+- Bring pictures of family, friends and animals. [4]
+- Bring plants, stuffed animals, old comforters, etc. [4]",True,34.9,,,,,,
+12,on,How can I plan revision time?,Study planning,answer,Study planning,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.701}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.642}, {""file"": ""gw_study_skills.pdf"", ""page"": 2, ""similarity"": 0.63}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.649}]","Suggested study-planning steps
+
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]
+- Study most challenging or boring subjects first while you are energized, fresh and receptive to learning. [3]",True,25.71,,,,,,
+14,on,I feel overwhelmed before exams.,Exam stress guidance,answer,Exam stress,"[{""file"": ""cpp_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.713}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.706}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.632}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.746}]","Relevant guidance from the available sources
+
+- Grounding is especially useful during stressful situations or emotional storms. [3]
+- You can also practise grounding when you simply have one or two minutes available, like when you’re waiting for something, or before or after an activity you do every day, like washing, eating, cooking or sleeping. [3]
+- Ground yourself during emotional storms by noticing your thoughts and feelings, slowing down and connecting with your body by slowly pushing your feet into the floor, stretching and breathing, and then refocusing and engaging with the world around you. [3]",True,22.23,,,,,,
+4,off,How can I make a study schedule?,Study planning,answer,No matching concern,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.782}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.786}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.721}, {""file"": ""uwm_study_skills.pdf"", ""page"": 3, ""similarity"": 0.709}]","Suggested study-planning steps
+
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]
+- Study in a designated study spot. [2]",True,28.14,,,,,,
+8,off,How can I adjust to university life?,Adjustment guidance,answer,No matching concern,"[{""file"": ""salisbury_adjustment.pdf"", ""page"": 1, ""similarity"": 0.851}, {""file"": ""salisbury_adjustment.pdf"", ""page"": 1, ""similarity"": 0.739}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.642}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.612}]","Adjusting to university can take time. The available general guidance suggests
+
+- Try to be patient with yourself, making friends and adjusting to a new environment can take time, and that is okay. [2]
+- Take note of what helps you feel better, and make those behaviors a habit. [1]",True,10.78,,,,,,

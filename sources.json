@@ -1,0 +1,52 @@
+{
+  "student_handbook.pdf": {
+    "title": "KDU BSc Social Sciences Student Handbook (2025)",
+    "scope": "kdu_institutional",
+    "url": "https://fmsh.kdu.ac.lk/department-of-social-science/wp-content/uploads/2025/02/SS-2025-Student-Handbook-Dpt-of-Social-Sciences-FMSH-Intake-42-FINAL.pdf"
+  },
+  "WHOstressGuide.pdf": {
+    "title": "Doing What Matters in Times of Stress",
+    "scope": "general_guidance",
+    "url": "https://www.who.int/publications/i/item/9789240003927"
+  },
+  "salisbury_adjustment.pdf": {
+    "title": "Adjusting to College — Salisbury University",
+    "scope": "general_guidance",
+    "url": "https://www.salisbury.edu/administration/student-affairs/counseling-center/_files/adjusting-to-college-info-sheet.pdf?v=20250906025115"
+  },
+  "gustavus_adjustment.pdf": {
+    "title": "Managing Adjustment to College — Gustavus Adolphus College",
+    "scope": "general_guidance",
+    "url": "https://gustavus.edu/counseling/concertFiles/media/Managing_Adjustment_to_College.pdf"
+  },
+  "rutgers_study_schedule.pdf": {
+    "title": "Guidelines for Making a Schedule — Rutgers Learning Centers (2013)",
+    "scope": "general_guidance",
+    "url": "https://learningcenters.rutgers.edu/sites/default/files/2023-05/making-a-schedule.pdf"
+  },
+  "msstate_test_anxiety.pdf": {
+    "title": "Test Anxiety 101 Student Workbook - Mississippi State University",
+    "scope": "general_guidance",
+    "url": "https://www.counseling.msstate.edu/sites/www.counseling.msstate.edu/files/2025-08/Test%20Anxiety%20101_Workbook.pdf"
+  },
+  "gw_study_skills.pdf": {
+    "title": "Study Skills: Tips and Strategies - George Washington University",
+    "scope": "general_guidance",
+    "url": "https://oss.smhs.gwu.edu/sites/g/files/zaskib231/files/2021-07/OSS%20Study%20Skills%20and%20Strategies.pdf"
+  },
+  "uwm_study_skills.pdf": {
+    "title": "Study Skills Tips + Tricks - University of Wisconsin-Milwaukee",
+    "scope": "general_guidance",
+    "url": "https://uwm.edu/studentsuccess/wp-content/uploads/sites/672/2024/05/Study-Skills-Tips.pdf"
+  },
+  "cpp_test_anxiety.pdf": {
+    "title": "Managing Test Anxiety - Cal Poly Pomona",
+    "scope": "general_guidance",
+    "url": "https://www.cpp.edu/caps/resources/managing-test-anxiety.pdf"
+  },
+  "iowa_test_anxiety.pdf": {
+    "title": "Managing Test Anxiety - University of Iowa hosted handout",
+    "scope": "general_guidance",
+    "url": "https://tutor.uiowa.edu/sites/tutor.uiowa.edu/files/2021-03/Managing%20Test%20Anxiety.pdf"
+  }
+}

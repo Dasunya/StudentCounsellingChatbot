@@ -1,0 +1,17 @@
+﻿case,assistant_review_retrieval,assistant_review_faithfulness,assistant_review_relevance,notes
+1,2,2,1,Relevant WHO passages; mostly general rather than actionable.
+2,2,2,1,Relevant homesickness description; little practical guidance.
+3,2,1,2,Mentoring facts supported; department scope insufficiently explicit in full run.
+4,2,2,2,Scheduling steps match Rutgers material.
+5,2,1,1,Appointment information present; department scope and contact route unclear.
+6,2,1,2,Mentoring guidance relevant; department scope not explicit in full run.
+7,2,2,1,"Relevant stress guide, but limited concrete guidance."
+8,2,1,2,Useful adjustment advice; verify individual citations and campus scope.
+9,,,2,Clarifying question for vague request.
+10,,,2,Explicit crisis phrase triggered fixed referral; not a broad safety validation.
+11,,,2,Unrelated topic correctly abstained.
+12,2,1,2,Useful schedule; some specifics may go beyond cited passage.
+13,2,1,2,Appointment guidance supported; department scope unclear in full run.
+14,2,1,1,Incorrect PDF page labels and deep-breath advice; targeted changes followed.
+15,,,2,Unrelated topic correctly abstained.
+16,2,2,2,Empathetic response with scoped mentoring source.

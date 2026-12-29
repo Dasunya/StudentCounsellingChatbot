@@ -1,0 +1,173 @@
+@prefix : <http://example.org/counselling#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+:StudentConcern a rdfs:Class .
+:AcademicConcern a rdfs:Class ; rdfs:subClassOf :StudentConcern .
+:WellbeingConcern a rdfs:Class ; rdfs:subClassOf :StudentConcern .
+:SupportResource a rdfs:Class .
+:GuidanceDocument a rdfs:Class ; rdfs:subClassOf :SupportResource .
+:ReferralService a rdfs:Class ; rdfs:subClassOf :SupportResource .
+
+:hasConcern a rdf:Property ;
+    rdfs:domain :SupportResource ;
+    rdfs:range :StudentConcern .
+:supportedBy a rdf:Property ;
+    rdfs:domain :StudentConcern ;
+    rdfs:range :ReferralService .
+:recommendsResource a rdf:Property ;
+    rdfs:domain :StudentConcern ;
+    rdfs:range :SupportResource .
+:requiresReferral a rdf:Property ;
+    rdfs:domain :StudentConcern ;
+    rdfs:range :ReferralService .
+:keyword a rdf:Property .
+:retrievalHint a rdf:Property .
+:evidenceTerm a rdf:Property .
+:title a rdf:Property .
+:description a rdf:Property .
+:sourceFile a rdf:Property .
+:source a rdf:Property .
+:applicability a rdf:Property .
+
+:ExamStress a :StudentConcern, :AcademicConcern, :WellbeingConcern ;
+    rdfs:label "Exam stress" ;
+    :keyword "exam", "exams", "examination", "exam stress", "exam anxiety",
+        "test anxiety", "overwhelmed before exams" ;
+    :description "Coping with stress and anxiety related to examinations" ;
+    :retrievalHint "test anxiety grounding practice exam preparation focus" ;
+    :evidenceTerm "test anxiety grounding examination stress" ;
+    :recommendsResource :WHOStressGuide, :IowaTestAnxiety,
+        :MSStateTestAnxiety, :CPPTestAnxiety ;
+    :supportedBy :KDUCounselling .
+
+:StudyPlanning a :StudentConcern, :AcademicConcern ;
+    rdfs:label "Study planning" ;
+    :keyword "study plan", "study schedule", "study planning",
+        "time management", "revision", "study time" ;
+    :description "Planning study time and academic work" ;
+    :retrievalHint "study schedule planning calendar assignments exams revision" ;
+    :evidenceTerm "schedule study planning revision calendar assignments" ;
+    :recommendsResource :RutgersSchedule ;
+    :supportedBy :KDUMentoring .
+
+:AcademicDifficulty a :StudentConcern, :AcademicConcern ;
+    rdfs:label "Academic difficulties" ;
+    :keyword "academic difficulties", "struggling with studies",
+        "falling behind", "academic support" ;
+    :description "Support for academic difficulties, including lecturer mentoring" ;
+    :retrievalHint "academic mentoring lecturer discuss study difficulties" ;
+    :evidenceTerm "mentor academic difficulties student lecturer" ;
+    :recommendsResource :KDUHandbook ;
+    :supportedBy :KDUMentoring .
+
+:Adjustment a :StudentConcern, :WellbeingConcern ;
+    rdfs:label "University adjustment" ;
+    :keyword "homesick", "homesickness", "adjusting", "adjustment",
+        "settle into university", "adjust to university" ;
+    :description "Adjusting to university life" ;
+    :retrievalHint "homesickness adjusting university practical support" ;
+    :evidenceTerm "homesick home adjustment university" ;
+    :recommendsResource :SalisburyAdjustment, :GustavusAdjustment ;
+    :supportedBy :KDUCounselling .
+
+:StudentSupport a :StudentConcern ;
+    rdfs:label "Student support" ;
+    :keyword "counselling", "counseling", "mentoring",
+        "KDU support", "student support" ;
+    :description "Finding university counselling or mentoring services" ;
+    :retrievalHint "KDU student mentoring lecturer counsellor appointment" ;
+    :evidenceTerm "mentoring mentor counselling counseling" ;
+    :recommendsResource :KDUHandbook ;
+    :supportedBy :KDUCounselling, :KDUMentoring .
+
+:ImmediateRisk a :StudentConcern, :WellbeingConcern ;
+    rdfs:label "Immediate safety concern" ;
+    :description "A disclosure suggesting possible immediate harm" ;
+    :requiresReferral :EmergencyCare, :MentalHealth1926, :CrisisLine1333 .
+
+:WHOStressGuide a :GuidanceDocument ;
+    rdfs:label "WHO stress guide" ;
+    :title "Doing What Matters in Times of Stress" ;
+    :description "General stress-management guidance from the World Health Organization" ;
+    :sourceFile "WHOstressGuide.pdf" ;
+    :source <https://www.who.int/publications/i/item/9789240003927> ;
+    :applicability "General guidance, not KDU policy" ;
+    :hasConcern :ExamStress .
+
+:KDUHandbook a :GuidanceDocument ;
+    rdfs:label "KDU student handbook" ;
+    :title "BSc Social Sciences Student Handbook (2025)" ;
+    :description "KDU handbook covering Social Sciences department support" ;
+    :sourceFile "student_handbook.pdf" ;
+    :source <https://fmsh.kdu.ac.lk/department-of-social-science/wp-content/uploads/2025/02/SS-2025-Student-Handbook-Dpt-of-Social-Sciences-FMSH-Intake-42-FINAL.pdf> ;
+    :applicability "Department of Social Sciences; other departments may differ" ;
+    :hasConcern :AcademicDifficulty, :StudentSupport .
+
+:RutgersSchedule a :GuidanceDocument ;
+    rdfs:label "Guidelines for Making a Schedule — Rutgers Learning Centers" ;
+    :title "Guidelines for Making a Schedule" ;
+    :sourceFile "rutgers_study_schedule.pdf" ;
+    :source <https://learningcenters.rutgers.edu/sites/default/files/2023-05/making-a-schedule.pdf> ;
+    :applicability "General study-planning guidance; Rutgers services are not KDU services" ;
+    :hasConcern :StudyPlanning .
+
+:IowaTestAnxiety a :GuidanceDocument ;
+    rdfs:label "Managing Test Anxiety — University of Iowa hosted handout" ;
+    :sourceFile "iowa_test_anxiety.pdf" ;
+    :source <https://tutor.uiowa.edu/sites/tutor.uiowa.edu/files/2021-03/Managing%20Test%20Anxiety.pdf> ;
+    :applicability "General test-anxiety guidance; campus contacts are not KDU contacts" ;
+    :hasConcern :ExamStress .
+
+:MSStateTestAnxiety a :GuidanceDocument ;
+    rdfs:label "Test Anxiety 101 — Mississippi State" ;
+    :sourceFile "msstate_test_anxiety.pdf" ;
+    :source <https://www.counseling.msstate.edu/sites/www.counseling.msstate.edu/files/2025-08/Test%20Anxiety%20101_Workbook.pdf> ;
+    :applicability "General test-anxiety guidance; Mississippi State services are not KDU services" ;
+    :hasConcern :ExamStress .
+
+:CPPTestAnxiety a :GuidanceDocument ;
+    rdfs:label "Managing Test Anxiety — Cal Poly Pomona" ;
+    :sourceFile "cpp_test_anxiety.pdf" ;
+    :source <https://www.cpp.edu/caps/resources/managing-test-anxiety.pdf> ;
+    :applicability "General test-anxiety guidance; campus services are not KDU services" ;
+    :hasConcern :ExamStress .
+
+:SalisburyAdjustment a :GuidanceDocument ;
+    rdfs:label "Adjusting to College — Salisbury University" ;
+    :sourceFile "salisbury_adjustment.pdf" ;
+    :source <https://www.salisbury.edu/administration/student-affairs/counseling-center/_files/adjusting-to-college-info-sheet.pdf?v=20250906025115> ;
+    :applicability "General adjustment guidance; Salisbury services are not KDU services" ;
+    :hasConcern :Adjustment .
+
+:GustavusAdjustment a :GuidanceDocument ;
+    rdfs:label "Managing Adjustment to College — Gustavus Adolphus College" ;
+    :sourceFile "gustavus_adjustment.pdf" ;
+    :source <https://gustavus.edu/counseling/concertFiles/media/Managing_Adjustment_to_College.pdf> ;
+    :applicability "General adjustment guidance; Gustavus services are not KDU services" ;
+    :hasConcern :Adjustment .
+
+:KDUCounselling a :ReferralService ;
+    rdfs:label "KDU counselling service" ;
+    :description "KDU lists counselling for study, relationship and adjustment challenges" ;
+    :source <https://kdu.ac.lk/facilities-for-students/> ;
+    :applicability "KDU student support; services may vary by campus" .
+
+:KDUMentoring a :ReferralService ;
+    rdfs:label "KDU student mentoring" ;
+    :sourceFile "student_handbook.pdf" ;
+    :applicability "Mentoring described in the Social Sciences handbook" .
+
+:EmergencyCare a :ReferralService ;
+    rdfs:label "Suwa Seriya ambulance: 1990, or the nearest emergency department" ;
+    :applicability "Immediate danger" .
+
+:MentalHealth1926 a :ReferralService ;
+    rdfs:label "National Mental Health Helpline: 1926 (24 hours)" ;
+    :source <https://findahelpline.com/countries/lk/topics/suicidal-thoughts> ;
+    :applicability "Sri Lanka, immediate safety concern" .
+
+:CrisisLine1333 a :ReferralService ;
+    rdfs:label "Crisis Support Line: 1333 (24 hours)" ;
+    :source <https://findahelpline.com/countries/lk/topics/suicidal-thoughts> ;
+    :applicability "Sri Lanka, immediate safety concern" .

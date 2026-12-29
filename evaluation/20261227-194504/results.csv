@@ -1,0 +1,41 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,answer,Exam stress,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.79}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 8, ""similarity"": 0.703}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.622}]","Relevant guidance from the available sources
+
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [1]
+- Practice tip: Grounding is especially useful during stressful situations or emotional storms. [4]
+- Tool 1: GROUNDING GROUND YOURSELF during emotional storms by NOTICING your thoughts and feelings, SLOWING DOWN and CONNECTING with your body by slowly pushing your feet into the floor, stretching and breathing, and then REFOCUSING and ENGAGING with the world around you. [4]",True,58.68,,,,,,
+4,on,How can I make a study schedule?,Study planning,answer,Study planning,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.782}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.721}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.786}, {""file"": ""uwm_study_skills.pdf"", ""page"": 3, ""similarity"": 0.709}]","Suggested study-planning steps
+
+- When unexpected events arise, plan another time in the week to make up the missed studying. [1]
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]",True,30.86,,,,,,
+7,on,How can I cope with stress?,Stress guidance,answer,General stress,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 132, ""similarity"": 0.745}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.684}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.661}, {""file"": ""WHOstressGuide.pdf"", ""page"": 31, ""similarity"": 0.727}]","Relevant guidance from the available sources
+
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [2]
+- Practice tip: Grounding is especially useful during stressful situations or emotional storms. [3]
+- Tool 1: GROUNDING GROUND YOURSELF during emotional storms by NOTICING your thoughts and feelings, SLOWING DOWN and CONNECTING with your body by slowly pushing your feet into the floor, stretching and breathing, and then REFOCUSING and ENGAGING with the world around you. [3]",True,41.21,,,,,,
+12,on,How can I plan revision time?,Study planning,answer,Study planning,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.701}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.642}, {""file"": ""gw_study_skills.pdf"", ""page"": 2, ""similarity"": 0.63}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.649}]","Suggested study-planning steps
+
+- When unexpected events arise, plan another time in the week to make up the missed studying. [1]
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]",True,35.34,,,,,,
+14,on,I feel overwhelmed before exams.,Exam stress guidance,answer,Exam stress,"[{""file"": ""cpp_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.713}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.706}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.632}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.746}]","Relevant guidance from the available sources
+
+- You can also practise grounding when you simply have one or two minutes available, like when you’re waiting for something, or before or after an activity you do every day, like washing, eating, cooking or sleeping. [3]
+- Tool 1: GROUNDING GROUND YOURSELF during emotional storms by NOTICING your thoughts and feelings, SLOWING DOWN and CONNECTING with your body by slowly pushing your feet into the floor, stretching and breathing, and then REFOCUSING and ENGAGING with the world around you. [3]
+- Practice tip: Grounding is especially useful during stressful situations or emotional storms. [3]",True,52.77,,,,,,
+1,off,How can I manage exam stress?,Stress guidance,answer,No matching concern,"[{""file"": ""iowa_test_anxiety.pdf"", ""page"": 2, ""similarity"": 0.79}, {""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""iowa_test_anxiety.pdf"", ""page"": 1, ""similarity"": 0.772}, {""file"": ""msstate_test_anxiety.pdf"", ""page"": 8, ""similarity"": 0.703}]","Relevant guidance from the available sources
+
+- When we engage in life, pay attention to others, focus on what we’re doing and live by our values, we manage stress much better. [2]
+- Write them down and use them on future exams. [1]",True,49.11,,,,,,
+4,off,How can I make a study schedule?,Study planning,answer,No matching concern,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.782}, {""file"": ""uwm_study_skills.pdf"", ""page"": 1, ""similarity"": 0.786}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.721}, {""file"": ""uwm_study_skills.pdf"", ""page"": 3, ""similarity"": 0.709}]","Suggested study-planning steps
+
+- When unexpected events arise, plan another time in the week to make up the missed studying. [1]
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]",True,23.54,,,,,,

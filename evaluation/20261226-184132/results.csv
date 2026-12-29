@@ -1,0 +1,52 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,answer,Exam stress,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.622}, {""file"": ""WHOstressGuide.pdf"", ""page"": 31, ""similarity"": 0.665}, {""file"": ""WHOstressGuide.pdf"", ""page"": 16, ""similarity"": 0.631}]","To manage exam stress effectively, follow these steps:
+
+1. **Engage and Focus**: Just as building muscles requires practice, managing stress also requires consistent effort. Engaging in activities that require attention can help you build your mental strength over time [1]. 
+
+2. **Practice Grounding Techniques**: Use grounding techniques to calm yourself during stressful situations or emotional storms. Notice your thoughts and feelings, slow down, connect with your body by pushing your feet into the floor, stretching, and breathing. Then refocus on what is around you, such as sights, sounds, textures, tastes, and smells [2]. 
+
+3. **Make Grounding a Habit**: Incorporate grounding exercises into your daily routine, like waiting for something or before/after activities you do regularly. This can make boring tasks more enjoyable and easier to use during challenging situations [2].
+
+4. **Manage Physical Symptoms of Stress**: Be aware that stress often affects physical health too. Changes in appetite, difficulty focusing, getting angry easily, having trouble sitting still, difficulty sleeping, feeling sad or guilty, worrying, crying, and feeling very tired are common signs of exam stress [4]. 
+
+By integrating these practices into your routine, you can better manage exam-related stress.",True,40.36,,,,,,
+3,on,What mentoring support does KDU offer?,Scoped KDU mentoring,answer,Student support,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.731}]","Relevant guidance from the available sources (KDU Social Sciences handbook; other departments may differ)
+
+- Every student of the department has been allocated a specific lecturer as his or her mentor to discuss their academic or personal difficulties they may encounter during the study period. [1]
+- The students are advised to meet their mentor regularly within the allocated hours of the time table to discuss their matters. [1]
+- The mentors will work with the students and guide them to find possible solutions for their common or individual issues. [1]",True,41.31,,,,,,
+6,on,I am falling behind in my studies.,Academic support,answer,Academic difficulties,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.593}]","Relevant guidance from the available sources (KDU Social Sciences handbook; other departments may differ)
+
+- Every student of the department has been allocated a specific lecturer as his or her mentor to discuss their academic or personal difficulties they may encounter during the study period. [1]
+- The students are advised to meet their mentor regularly within the allocated hours of the time table to discuss their matters. [1]
+- The mentors will work with the students and guide them to find possible solutions for their common or individual issues. [1]",True,28.21,,,,,,
+14,on,I feel overwhelmed before exams.,Exam stress guidance,answer,Exam stress,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.632}, {""file"": ""WHOstressGuide.pdf"", ""page"": 49, ""similarity"": 0.641}, {""file"": ""WHOstressGuide.pdf"", ""page"": 108, ""similarity"": 0.657}, {""file"": ""WHOstressGuide.pdf"", ""page"": 53, ""similarity"": 0.651}]","To manage exam stress effectively, you can use techniques from the provided resources to help calm your mind and focus better. Here are some practical steps:
+
+1. **Grounding Technique**: Use grounding exercises as a tool during stressful situations or emotional storms. For example, when feeling overwhelmed before an exam, take a moment to notice your thoughts and feelings (page 122 of [1]). Slowly push your feet into the floor, stretch, breathe deeply, and then reconnect with what you see, hear, touch, taste, and smell around you. This can help you stay present in the moment rather than being overwhelmed by stress.
+
+3. **Self-Care**: Remember to be kind to yourself (page 106 of [2]). Acknowledge that feeling overwhelmed is normal, but also remind yourself that it's okay and that you are capable of managing stress with these skills.
+
+4. **Consistent Practice**: Make a plan for when and how often you will practice grounding exercises throughout your day (page 53 of [1]). Even short periods of just one or two minutes can be beneficial, especially before exams to help reduce anxiety and improve focus.
+
+By integrating these practices into your daily routine, you can better manage exam stress and maintain a clearer mind during important assessments.",True,47.73,,,,,,
+1,off,How can I manage exam stress?,Stress guidance,answer,No matching concern,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.634}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.622}, {""file"": ""WHOstressGuide.pdf"", ""page"": 132, ""similarity"": 0.652}]","To manage exam stress effectively, consider the following steps based on the provided sources:
+
+1. **Practice Grounding Techniques**: Engage in grounding exercises to help you stay present and calm during stressful situations [3]. These techniques involve noticing your thoughts and feelings, slowing down, connecting with your body through physical sensations like pushing your feet into the floor, stretching, and breathing. This can be particularly useful before or after daily activities that might otherwise feel mundane.
+
+2. **Utilize a Study Schedule**: Plan out your study sessions in advance to manage time effectively [2]. Use a monthly calendar to fill in assignments, exams, and personal dates like vacations. This helps ensure you have enough preparation time for important tasks and can adjust schedules as needed due to unexpected events.
+
+3. **Exercise Regularly**: Incorporate physical fitness into your routine since a healthy body supports a healthy mind [2]. Exercise not only improves physical health but also reduces stress levels by releasing endorphins, which are natural mood lifters.
+
+4. **Allocate Relaxation Time**: Plan relaxation and personal time in your schedule to help manage stress [2]. This can include activities like reading, listening to music, or engaging in hobbies that you enjoy. These breaks allow you to recharge and maintain a balanced approach to studying.
+
+5. **Seek Support When Needed**: If you find yourself overwhelmed by exam stress, consider reaching out for support from friends, family, or academic advisors [1]. Sometimes talking about your concerns can provide relief and help you develop strategies to manage stress more effectively.
+
+By integrating these practices into your daily routine, you can better cope with the pressures of exams.",True,45.97,,,,,,
+3,off,What mentoring support does KDU offer?,Scoped KDU mentoring,answer,No matching concern,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.731}]","KDU offers mentoring support for students in the Social Sciences department, where each student is allocated a specific lecturer as their mentor. This mentorship includes regular meetings within the allocated time table hours to discuss academic or personal issues [1]. The mentors are there to guide students towards finding solutions for both common and individual problems they may face during their studies.
+
+For students who might be experiencing personal or psychological difficulties, KDU also provides a qualified and dedicated counsellor. Students can make prior appointments for counselling sessions in a safe and confidential environment. E-counselling is available as an additional option under the highest confidentiality [1].",True,25.61,,,,,,
+6,off,I am falling behind in my studies.,Academic support,answer,No matching concern,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.61}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.589}, {""file"": ""WHOstressGuide.pdf"", ""page"": 79, ""similarity"": 0.671}, {""file"": ""WHOstressGuide.pdf"", ""page"": 103, ""similarity"": 0.651}]","Relevant guidance from the available sources
+
+- Plan for at least 2 hours of study time for each class hour; this can vary depending on the difficulty and subject matter of the course. 3. [1]
+- When unexpected events arise, plan another time in the week to make up the missed studying. 8. [1]
+- Utilize day time hours for study as much as possible. [1]",True,51.19,,,,,,

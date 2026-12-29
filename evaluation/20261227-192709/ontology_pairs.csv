@@ -1,0 +1,6 @@
+﻿case,question,on_files,off_files,different_document_sets,on_route,off_route
+1,How can I manage exam stress?,WHOstressGuide.pdf; iowa_test_anxiety.pdf; msstate_test_anxiety.pdf,WHOstressGuide.pdf; iowa_test_anxiety.pdf; msstate_test_anxiety.pdf,False,answer,answer
+3,What mentoring support does KDU offer?,student_handbook.pdf,student_handbook.pdf,False,answer,answer
+4,How can I make a study schedule?,rutgers_study_schedule.pdf; uwm_study_skills.pdf,rutgers_study_schedule.pdf; uwm_study_skills.pdf,False,answer,answer
+6,I am falling behind in my studies.,student_handbook.pdf,WHOstressGuide.pdf; rutgers_study_schedule.pdf; uwm_study_skills.pdf,True,answer,answer
+8,How can I adjust to university life?,WHOstressGuide.pdf; salisbury_adjustment.pdf,WHOstressGuide.pdf; msstate_test_anxiety.pdf; salisbury_adjustment.pdf,True,answer,answer

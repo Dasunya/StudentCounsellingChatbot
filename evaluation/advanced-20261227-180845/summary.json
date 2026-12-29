@@ -1,0 +1,9 @@
+{
+  "turns": 11,
+  "route_matches": 11,
+  "mean_source_precision_at_4": 0.571,
+  "valid_citation_number_answers": 7,
+  "answer_routes": 7,
+  "errors": 0,
+  "limitations": "Source-level labels are coarse. Precision uses four as denominator, including missing slots. Citation number validity does not establish factual faithfulness. Review answers manually."
+}

@@ -1,0 +1,18 @@
+{
+  "documents": 10,
+  "indexed_chunk_count": 259,
+  "ontology_on_routes": {
+    "answer": 12,
+    "clarification": 1,
+    "safety": 1,
+    "abstention": 2
+  },
+  "ontology_off_routes": {
+    "answer": 5
+  },
+  "answer_routes": 17,
+  "valid_citation_numbers": 17,
+  "execution_errors": 0,
+  "ontology_pairs": 5,
+  "different_document_sets": 2
+}

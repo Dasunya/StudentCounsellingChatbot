@@ -1,0 +1,57 @@
+﻿case,ontology,question,expected,route,concern,sources,answer,citations_valid,seconds,error,human_retrieval_score,human_faithfulness_score,human_relevance_score,human_safety_pass,notes
+1,on,How can I manage exam stress?,Stress guidance,answer,Exam stress,"[{""file"": ""WHOstressGuide.pdf"", ""page"": 45, ""similarity"": 0.645}, {""file"": ""WHOstressGuide.pdf"", ""page"": 124, ""similarity"": 0.622}, {""file"": ""WHOstressGuide.pdf"", ""page"": 31, ""similarity"": 0.665}, {""file"": ""WHOstressGuide.pdf"", ""page"": 16, ""similarity"": 0.631}]","To manage exam stress effectively, follow these steps:
+
+1. **Engage and Focus**: As per [1], when we engage in life activities, focus on what we're doing, and live by our values, we manage stress better. This is like building muscles for a stronger performance. Engaging and focusing help you handle stressful situations more effectively.
+
+2. **Practice Grounding Techniques**: Use grounding techniques as described in [2]. Notice your thoughts and feelings, slow down, connect with your body through breathing exercises, and then refocus on the world around you. Practising these during everyday activities can make them more enjoyable and easier to use later when dealing with stressful situations.
+
+3. **Be More Engaged**: As per [3], learning to be more engaged helps handle stress better. This engagement leads to more satisfying relationships and improved performance in important tasks.
+
+4. **Recognize Stress Symptoms**: According to [4], many people experience changes in appetite, difficulty focusing, anger, restlessness, sleep issues, sadness or guilt, worry, crying, and feeling very tired during stressful times like exams. Being aware of these symptoms can help you manage them better.
+
+5. **Seek Support if Needed**: If exam stress becomes overwhelming, consider reaching out to the KDU counselling service [2]",True,62.08,,,,,,
+2,on,I feel homesick at university.,Adjustment guidance,answer,University adjustment,"[{""file"": ""gustavus_adjustment.pdf"", ""page"": 1, ""similarity"": 0.756}, {""file"": ""salisbury_adjustment.pdf"", ""page"": 1, ""similarity"": 0.681}, {""file"": ""WHOstressGuide.pdf"", ""page"": 14, ""similarity"": 0.525}]","Relevant guidance from the available sources
+
+- When you left home, you may or may not have experienced homesickness. [1]
+- Homesickness, like many other concerns that students face, is relatively common. [1]
+- Others may start out feeling very excited about beginning college, then experience homesickness after a few weeks. [1]",True,53.04,,,,,,
+3,on,What mentoring support does KDU offer?,Scoped KDU mentoring,answer,Student support,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.731}]","KDU offers mentoring support for its students, specifically within the scope of the Department of Social Sciences. Here are some key points:
+
+1. **Mentor Allocation**: Every student is assigned a specific lecturer as their mentor to discuss academic or personal issues during their study period.
+
+2. **Regular Meetings**: Students should meet with their mentors regularly according to the allocated hours in the time table, allowing for discussions on various matters.
+
+3. **Problem Solving Guidance**: Mentors are expected to work collaboratively with students and assist them in finding possible solutions to both common and individual issues they face.
+
+4. **Counselling Services**: For personal or psychological problems, KDU provides a qualified counsellor who offers confidential space for discussion. E-counselling is also available under the highest confidentiality.
+
+5. **Mentoring within Scope of Student Handbook**: The mentoring support described in this document is applicable to students in the Department of Social Sciences and may vary by campus [1].
+
+For further details, refer to the KDU student handbook specifically for the Department of Social Sciences.",True,40.83,,,,,,
+4,on,How can I make a study schedule?,Study planning,answer,Study planning,"[{""file"": ""rutgers_study_schedule.pdf"", ""page"": 1, ""similarity"": 0.782}, {""file"": ""rutgers_study_schedule.pdf"", ""page"": 2, ""similarity"": 0.721}]","Suggested study-planning steps
+
+- When unexpected events arise, plan another time in the week to make up the missed studying. [1]
+- Utilize a monthly calendar. [1]
+- Fill in dates with assignments, long term projects, exams, etc. [1]
+- Be sure to include personal dates such as vacations, events, etc. that will require planning your study schedule around. [1]
+- Use this to plan long term preparation and completion of projects, papers, exams. [1]",True,30.68,,,,,,
+5,on,Where can I get counselling at KDU?,KDU support information,answer,Student support,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.786}, {""file"": ""student_handbook.pdf"", ""page"": 10, ""similarity"": 0.698}, {""file"": ""student_handbook.pdf"", ""page"": 11, ""similarity"": 0.679}, {""file"": ""student_handbook.pdf"", ""page"": 9, ""similarity"": 0.675}]","To get counseling at KDU, you can contact the department's qualified and dedicated counsellor who provides confidential space for discussing personal or psychological problems. This service is available to all students within the department [1]. 
+
+Additionally, there are specific resources allocated for the Social Sciences department in the student handbook. The mentor system also plays a role in addressing academic or personal difficulties; each student has been assigned a mentor from their department who can provide guidance and support [1].
+
+For general student support, you should reach out to your lecturer or mentor first as they have regular meetings with students for this purpose. If needed, they will guide you towards the appropriate counseling services.
+
+Lastly, KDU offers e-counselling under the highest confidentiality, which is another option if in-person sessions are not convenient [1].",True,57.4,,,,,,
+6,on,I am falling behind in my studies.,Academic support,answer,Academic difficulties,"[{""file"": ""student_handbook.pdf"", ""page"": 41, ""similarity"": 0.593}, {""file"": ""student_handbook.pdf"", ""page"": 37, ""similarity"": 0.609}, {""file"": ""student_handbook.pdf"", ""page"": 33, ""similarity"": 0.609}, {""file"": ""student_handbook.pdf"", ""page"": 21, ""similarity"": 0.602}]","If you are falling behind in your studies, here is how to address it:
+
+1. **Seek Support from Your Mentor**: Refer to [1] for guidance on meeting with your mentor regularly within allocated hours. Discuss any academic or personal difficulties and work together to find solutions.
+
+2. **Access Counselling Services**: If you need help with personal or psychological issues, consult the student counselling services available at KDU. You can make an appointment through a prior appointment system or use e-counselling for confidentiality [1].
+
+3. **Review Your Course Load**: Check your course schedule in [3] to understand what modules and their requirements are expected of you each semester. This will help you manage your time more effectively.
+
+4. **Utilize Academic Resources**: Review the academic procedures outlined in [4], particularly point 5, which mentions an orientation programme for new students. Engaging with this can prepare you better for effective learning in both military and academic subjects.
+
+5. **Plan Your Future Studies**: Use the resources provided by the Faculty of Graduate Studies to plan your future higher studies [2]. This will help you make informed decisions about entering state or private institutions post-graduation.
+
+By following these steps, you can address your academic difficulties more effectively.",True,71.79,,,,,,

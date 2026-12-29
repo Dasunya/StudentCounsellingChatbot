@@ -1,0 +1,6 @@
+streamlit==1.69.0
+rdflib==7.6.0
+chromadb==1.5.9
+requests==2.34.2
+pypdf==7.4.2
+numpy==2.5.5
